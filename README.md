@@ -1,7 +1,16 @@
 # Thông Tin Sinh Viên
 ### Họ Tên: Trần Trương Ngọc Uyển 
 
-### MSSV: B2207576
+### MSSV: B2207576  
+# Video Demo  
+### Trang Admin
+
+[![Video 1](https://github.com/USERNAME/REPO/raw/main/thumb1.png)](https://drive.google.com/file/d/14sv7GFoto4FjBv2ARHot8wJxDp7C1fRR/view?usp=sharing)
+
+### Trang Độc Giả
+
+[![Video 2](https://github.com/USERNAME/REPO/raw/main/thumb2.png)](https://drive.google.com/file/d/14gqmKHwNIfrmuua0VVugHoBdXP2jBBiQ/view?usp=sharing)
+
 # BookVoyager
 
 📚 **BookVoyager** là hệ thống quản lý và mượn sách trực tuyến. Hệ thống giúp người dùng dễ dàng tra cứu thông tin sách, tác giả, nhà xuất bản, đồng thời cho phép mượn sách trực tuyến và theo dõi lịch sử mượn trả. Với giao diện thân thiện, BookVoyager không chỉ hỗ trợ độc giả tìm kiếm nhanh chóng mà còn giúp quản trị viên quản lý thư viện một cách hiệu quả, tiết kiệm thời gian và giảm thiểu sai sót trong quá trình quản lý.
