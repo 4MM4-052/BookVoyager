@@ -5,11 +5,11 @@
 # Video Demo  
 ### Trang Admin
 
-[![Video 1](https://github.com/USERNAME/REPO/raw/main/thumb1.png)](https://drive.google.com/file/d/14sv7GFoto4FjBv2ARHot8wJxDp7C1fRR/view?usp=sharing)
+[🎬 Xem video](https://drive.google.com/file/d/14sv7GFoto4FjBv2ARHot8wJxDp7C1fRR/view?usp=sharing)
 
 ### Trang Độc Giả
 
-[![Video 2](https://github.com/USERNAME/REPO/raw/main/thumb2.png)](https://drive.google.com/file/d/14gqmKHwNIfrmuua0VVugHoBdXP2jBBiQ/view?usp=sharing)
+[🎥 Xem video](https://drive.google.com/file/d/14gqmKHwNIfrmuua0VVugHoBdXP2jBBiQ/view?usp=sharing)
 
 # BookVoyager
 
